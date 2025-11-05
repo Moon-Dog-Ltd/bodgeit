@@ -54,7 +54,7 @@ Change your password: <br/><br/>
 	<table>
 	<tr>
 		<td>Name</td>
-		<td><%=username%></td>
+		<td><%=org.apache.commons.text.StringEscapeUtils.escapeHtml4(username)%></td>
 	</tr>
 	<tr>
 		<td>New Password:</td>
